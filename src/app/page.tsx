@@ -587,17 +587,17 @@ export default function Home() {
                         type="button"
                         onClick={reproducirVozSanta}
                         disabled={generandoVoz || reproduciendoVoz}
-                        className="inline-flex items-center gap-1.5 rounded-lg border border-[#fca5a5]/70 bg-[#c8102e] px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-[#a00d24] disabled:cursor-not-allowed disabled:opacity-60"
+                        className="inline-flex items-center gap-1.5 rounded-lg border-2 border-[#c8102e] bg-white px-3 py-1.5 text-xs font-semibold text-[#c8102e] shadow-sm transition hover:bg-[#fff5f5] disabled:cursor-not-allowed disabled:opacity-60"
                       >
                         <svg
                           viewBox="0 0 24 24"
                           className="h-4 w-4 shrink-0"
                           aria-hidden="true"
                         >
-                          <path d="M5 10 C6 4, 18 3, 19 10 Z" fill="#ffffff" />
-                          <circle cx="19" cy="7" r="1.8" fill="#ffffff" />
+                          <path d="M5 10 C6 4, 18 3, 19 10 Z" fill="#c8102e" />
+                          <circle cx="19" cy="7" r="1.8" fill="#c8102e" />
                           <circle cx="12" cy="13.5" r="4.5" fill="#fde2c8" />
-                          <path d="M7.5 14 C7.5 19.5, 16.5 19.5, 16.5 14 C14.5 15.5, 9.5 15.5, 7.5 14 Z" fill="#ffffff" />
+                          <path d="M7.5 14 C7.5 19.5, 16.5 19.5, 16.5 14 C14.5 15.5, 9.5 15.5, 7.5 14 Z" fill="#f1f5f9" stroke="#cbd5e1" strokeWidth="0.6" />
                           <circle cx="12" cy="14" r="1" fill="#c8102e" />
                         </svg>
                         {generandoVoz
@@ -605,6 +605,20 @@ export default function Home() {
                           : reproduciendoVoz
                             ? "Hablando..."
                             : "Santa Claus"}
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          className="h-3.5 w-3.5 shrink-0"
+                          aria-hidden="true"
+                        >
+                          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" />
+                          <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                          <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                        </svg>
                       </button>
                     </div>
                   </div>
